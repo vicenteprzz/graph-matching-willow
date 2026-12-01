@@ -1,0 +1,6 @@
+category,img_i,img_j,acc_default,BETA_0,BETA_F,BETA_RATE,I0,acc_tuned
+Car,1,38,0.0,0.1,50.0,1.02,10,0.8
+Duck,0,1,0.0,0.1,80.0,1.001,10,0.7
+Face,0,12,0.0,0.1,50.0,1.02,10,0.4
+Motorbike,0,3,0.0,0.1,50.0,1.02,10,0.8
+Winebottle,0,8,0.0,0.1,50.0,1.02,10,1.0
