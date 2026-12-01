@@ -6,9 +6,9 @@ Finding keypoint correspondences between pairs of images by modelling each image
 
 ## Pipeline
 
-1. **Graph construction**: build a graph over the annotated keypoints of each image (Delaunay triangulation, k-NN and fully connected variants).
+1. **Graph construction**: build a graph over the annotated keypoints of each image (Delaunay triangulation and k-NN).
 2. **Node and edge affinities**: combine spatial and geometric descriptors into an affinity matrix.
-3. **Matching**: solve the assignment between the two graphs and score it against the ground truth.
+3. **Matching**: solve the assignment between the two graphs with the Hungarian algorithm and score it against the ground truth.
 4. **Topological features**: add **node2vec** embeddings to the spatial descriptors and grid-search how to weight the two.
 5. **SoftAssign**: implement **Sinkhorn** normalisation and the **SoftAssign** graduated-assignment algorithm from scratch, tune its annealing schedule (β₀, β_f, rate), then turn the soft matching into a binary one.
 
@@ -31,7 +31,7 @@ The full results, including the node2vec weighting grid and the SoftAssign tunin
 | # | Notebook | Topic |
 |---|---|---|
 | 1 | [01_intro](notebooks/01_intro.ipynb) | Loading WILLOW, visualising keypoints |
-| 2 | [02_graph_construction](notebooks/02_graph_construction.ipynb) | Delaunay / k-NN / complete graphs |
+| 2 | [02_graph_construction](notebooks/02_graph_construction.ipynb) | Delaunay and k-NN graphs |
 | 3 | [03_graph_matching](notebooks/03_graph_matching.ipynb) | Affinity matrices and the end-to-end matching pipeline |
 | 4 | [04_topological_features](notebooks/04_topological_features.ipynb) | node2vec embeddings plus spatial features |
 | 5 | [05_softassign](notebooks/05_softassign.ipynb) | Sinkhorn and SoftAssign from scratch |
